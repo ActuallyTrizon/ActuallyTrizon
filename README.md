@@ -11,12 +11,10 @@ Currently I'm working on personal projects.
 - **Main Languages:** C, Rust.
 - **Side Languages:** Kotlin, Python, Java.
 - **Learning:** Systems programming, memory management & C & Rust development, I will learn others as well.
-- **Active Projects:** Zazi
+- **Active Projects:** Sui
 - **Platforms:** Android & Linux
 
-I'm still figuring it out.
-
-Currently I'm working on Zazi locally it doesn't have a repository.
+I'm still figuring it out
 
 ---
 
